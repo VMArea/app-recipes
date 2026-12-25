@@ -2,7 +2,7 @@
 
 Install scripts for self-hosted apps on a fresh Ubuntu 24.04 server. One command installs one app, creates its admin account, and prints the generated credentials once.
 
-These are the installers behind the one-click apps at [VMArea](https://vmarea.com). They run standalone on any server you control.
+Made by [VMArea](https://vmarea.com). They run on any server you control.
 
 ## Supported systems
 
