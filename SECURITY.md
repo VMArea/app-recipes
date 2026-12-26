@@ -2,7 +2,7 @@
 
 ## Reporting a vulnerability
 
-Email hello@vmarea.com with the details. Please do not open a public issue for a security problem.
+Email security@vmarea.com with the details. Please do not open a public issue for a security problem.
 
 Include the script and version affected, what you observed and, if you can, the steps to reproduce it. We will acknowledge your report and keep you informed until it is resolved.
 
